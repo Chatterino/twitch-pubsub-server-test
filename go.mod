@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	git.kotmisia.pl/Mm2PL/examples v1.0.0
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 )
 
 require (
